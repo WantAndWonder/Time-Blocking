@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleExecutable</key><string>Time Blocking</string>
+  <key>CFBundleIdentifier</key><string>org.example.timeblocking.standalone</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleName</key><string>Time Blocking</string>
+  <key>CFBundleDisplayName</key><string>Time Blocking</string>
+  <key>CFBundleIconFile</key><string>AppIcon.icns</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>0.6.2</string>
+  <key>CFBundleVersion</key><string>9</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>NSCalendarsFullAccessUsageDescription</key><string>Protect your calendar appointments while planning and publish planner blocks when you approve an update.</string>
+  <key>NSMicrophoneUsageDescription</key><string>Capture your voice when you select Dictate in Time Blocking.</string>
+  <key>NSSpeechRecognitionUsageDescription</key><string>Turn spoken updates into text on this Mac when you use Dictate.</string>
+  <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>

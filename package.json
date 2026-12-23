@@ -1,0 +1,20 @@
+{
+  "name": "time-blocking",
+  "version": "0.6.2",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "agent": "node agent.mjs",
+    "test": "node --test",
+    "build:mac": "node mac/build.mjs",
+    "build:web": "node scripts/build-web.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0"
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Time Blocking calendar</title>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="#213b54"/>
+  <rect x="49" y="51" width="158" height="158" rx="15" fill="#fff8e9"/>
+  <path d="M84 42v25m88-25v25" fill="none" stroke="#ffc380" stroke-width="12" stroke-linecap="round"/>
+  <rect x="67" y="84" width="89" height="24" rx="7" fill="#475ec9"/>
+  <rect x="92" y="122" width="97" height="24" rx="7" fill="#d88643"/>
+  <rect x="67" y="160" width="72" height="24" rx="7" fill="#408b7a"/>
+</svg>

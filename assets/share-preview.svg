@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Time Blocking</title>
+  <desc id="desc">A sample community workshop day with an agenda, quiz questions, and a break.</desc>
+  <rect width="1200" height="630" fill="#fbf4e7"/>
+  <g transform="translate(78 90)">
+    <rect width="78" height="78" rx="18" fill="#213b54"/>
+    <rect x="13" y="16" width="52" height="49" rx="6" fill="#fff8e9"/>
+    <path d="M25 13v9m27-9v9" fill="none" stroke="#ffc380" stroke-width="4" stroke-linecap="round"/>
+    <rect x="20" y="27" width="27" height="7" rx="2" fill="#475ec9"/>
+    <rect x="28" y="38" width="30" height="7" rx="2" fill="#d88643"/>
+    <rect x="20" y="49" width="22" height="7" rx="2" fill="#408b7a"/>
+  </g>
+  <g fill="#213b54" font-family="Georgia, serif" font-size="96" font-weight="bold">
+    <text x="70" y="310">Time</text><text x="70" y="414">Blocking</text>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="75" y="490" font-size="28" fill="#405260">A daily planner and focus timer.</text>
+    <rect x="575" y="64" width="556" height="502" rx="28" fill="#fffdfa"/>
+    <text x="609" y="126" font-family="Georgia, serif" font-size="33" font-weight="bold" fill="#213b54">Workshop day</text>
+    <rect x="605" y="158" width="496" height="99" rx="13" fill="#dfe5ff"/>
+    <rect x="605" y="272" width="496" height="124" rx="13" fill="#ffe2b8"/>
+    <rect x="605" y="411" width="496" height="103" rx="13" fill="#cfeade"/>
+    <g fill="#213b54" font-size="21">
+      <text x="631" y="194">12:30 PM</text><text x="631" y="310">1:00 PM</text><text x="631" y="449">1:50 PM</text>
+    </g>
+    <g fill="#213b54" font-size="28" font-weight="bold">
+      <text x="631" y="231">Draft the workshop agenda</text><text x="631" y="353">Write quiz questions</text><text x="631" y="488">Take a break</text>
+    </g>
+  </g>
+</svg>

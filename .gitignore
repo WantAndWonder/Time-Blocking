@@ -1,0 +1,10 @@
+/build/
+/node_modules/
+/.time-blocking-standalone-agent/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+time-blocking-backup-*.json
+*.ics
